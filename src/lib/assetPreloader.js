@@ -50,8 +50,8 @@ export function preloadSiteAssets({
     addTask(1.5, () => Promise.resolve().then(loadChunk).catch(() => null))
   }
 
-  // 3. Aset visual section bawah versi WebP ringan (foto profil, logo afiliasi/pendidikan, dan pratinjau sertifikat)
-  const secondaryImages = new Set(['/profile.webp', '/logos/sman1kasihan.webp'])
+  // 3. Aset visual section bawah versi WebP ringan (foto profil, cover CV, logo afiliasi/pendidikan, dan pratinjau sertifikat)
+  const secondaryImages = new Set(['/profile.webp', '/cv-cover.webp', '/logos/sman1kasihan.webp'])
   for (const item of affiliations) {
     if (item.logo) secondaryImages.add(toWebpSrc(item.logo))
   }

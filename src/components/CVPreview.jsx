@@ -6,10 +6,6 @@ import Magnetic from './Magnetic'
 import Toast, { copyText, useToast } from './Toast'
 import { blurUp, springTilt, viewportOnce } from '../lib/motion'
 
-const nameParts = profile.display.trim().split(/\s+/)
-const firstName = nameParts[0] || profile.display
-const restName = nameParts.slice(1).join(' ')
-
 export default function CVPreview() {
   const [toast, showToast] = useToast()
   const stageRef = useRef(null)
@@ -102,7 +98,7 @@ export default function CVPreview() {
               </div>
             </div>
 
-            {/* Kanan: lembar kertas 3D melayang super minimal hanya nama besar di tengah */}
+            {/* Kanan: kartu cover Titanium 3D melayang interaktif */}
             <div className="cv-stage__visual">
               <div className="cv-stage__mesh" aria-hidden="true" />
 
@@ -129,16 +125,19 @@ export default function CVPreview() {
                       }
                 }
               >
+                <picture className="cv-sheet__cover">
+                  <source srcSet="/cv-cover.webp" type="image/webp" />
+                  <img
+                    src="/cv-cover.jpg"
+                    alt={`Cover Curriculum Vitae ${profile.display}`}
+                    width="900"
+                    height="1116"
+                    loading="lazy"
+                    decoding="async"
+                    draggable={false}
+                  />
+                </picture>
                 <span className="cv-sheet__sheen" aria-hidden="true" />
-                <span className="cv-sheet__monogram">
-                  {firstName}
-                  {restName && (
-                    <>
-                      <br />
-                      {restName}
-                    </>
-                  )}
-                </span>
               </motion.a>
             </div>
           </div>
