@@ -215,9 +215,9 @@ Agar tidak membaca 4.100 baris CSS sekaligus, langsung lompat ke bagian terkait:
 
 ---
 
-## 7. Menambah atau Mengubah Proyek (Daftar Aktif Saat Ini: 9 Proyek)
+## 7. Menambah atau Mengubah Proyek (Daftar Aktif Saat Ini: 10 Proyek)
 
-Daftar di `src/data/content.js` saat ini: `01 Desiltrace`, `02 SurveyMETER`, `03 Simonev Renaksi`, `04 Pemilwa KMTEDI`, `05 Hongfilms`, `06 Rongsok.in`, `07 Somnia`, `08 Simpondok`, `09 TNA Sekolah Rakyat`.
+Daftar di `src/data/content.js` saat ini: `01 Desiltrace`, `02 SurveyMETER`, `03 Simonev Renaksi`, `04 Pemilwa KMTEDI`, `05 Hongfilms`, `06 Rongsok.in`, `07 Somnia`, `08 Simpondok`, `09 TNA Sekolah Rakyat`, `10 Araninda x Kata Aksara`.
 
 Jika menambah atau mengganti proyek `<slug>`:
 1. Siapkan 3 file aset gambar bersih (rasio ~`16:10`):

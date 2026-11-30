@@ -5,7 +5,7 @@
 >
   <url>
     <loc>https://www.akuabel.my.id/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -56,10 +56,14 @@
       <image:loc>https://www.akuabel.my.id/projects/tna-sekolah-rakyat.jpg</image:loc>
       <image:title>TNA Sekolah Rakyat - Sistem Survei Kebutuhan Pelatihan BBPPKS Yogyakarta</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://www.akuabel.my.id/projects/araninda.jpg</image:loc>
+      <image:title>Araninda x Kata Aksara - Storefront Bridal MUA dan Wedding Organizer Yogyakarta</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.akuabel.my.id/cv-muhammad-abel-abhinaya.pdf</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

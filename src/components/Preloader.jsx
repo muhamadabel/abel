@@ -12,8 +12,8 @@ const nameParts = profile.display.trim().split(/\s+/)
 const leftWord = nameParts[0] || profile.display
 const rightWord = nameParts.length > 1 ? `${nameParts.slice(1).join(' ')}.` : ''
 
-// Distribusi lintang 3D supaya 9 proyek membentuk bola/globe utuh, namun 3 kartu utama tetap harmonis saat membuka
-const LATITUDES = [0.0, 0.34, -0.34, 0.42, -0.40, 0.36, -0.38, 0.28, -0.26]
+// Distribusi lintang 3D supaya 10 proyek membentuk bola/globe utuh, namun 3 kartu utama tetap harmonis saat membuka
+const LATITUDES = [0.0, 0.34, -0.34, 0.42, -0.40, 0.36, -0.38, 0.28, -0.26, 0.24]
 
 function computeGlobeRadius(w, h) {
   return Math.min(w * (w < 640 ? 0.46 : 0.34), h * (w < 640 ? 0.34 : 0.42), 400)

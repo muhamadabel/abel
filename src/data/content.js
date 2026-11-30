@@ -245,6 +245,21 @@ export const projects = [
     repo: '',
     isPrivate: true,
   },
+  {
+    id: 'araninda',
+    num: '10',
+    title: 'Araninda x Kata Aksara',
+    year: '2026',
+    category: 'Commercial Storefront',
+    role: 'Full-Stack & UI Developer',
+    desc: 'Storefront editorial kolaborasi Araninda Makeup dan Kata Aksara WO di Yogyakarta dengan katalog 3 tab (8 paket wedding, 11 additional, 12 satuan), galeri 35 foto WebP, dan Quick-Book WhatsApp.',
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
+    live: 'https://araninda.site/',
+    image: '/projects/araninda.jpg',
+    tint: '#9b394b',
+    repo: '',
+    isPrivate: true,
+  },
 ]
 
 export const skills = [
